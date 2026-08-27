@@ -1,0 +1,6 @@
+{
+  "name": "Bolsas de Crochê e Couro - Ateliê Artesanal",
+  "description": "Ateliê exclusivo de bolsas artesanais de alta costura combinando o requinte do crochê premium e couro legítimo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
